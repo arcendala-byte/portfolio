@@ -1,11 +1,11 @@
 
 import type { PortfolioData } from "@/types/portfolio";
-import agriLinkPreview from "./agrilink.png";
 import luxuryEstatePreview from "./luxury_estate.png";
 import utuhisaniPreview from "./utuhisaniwins.jpg.png";
 import kenyaInsiderPreview from "./kenya_insider.png";
 import counterfeitCurrencyPreview from "./counterfeit.jpg.png";
 import studykenyaPreview from "./study_kenya.jpg.png";
+import cecmkuPreview from "./cecmku.png";
 
 /**
  * PORTFOLIO CONTENT
@@ -211,53 +211,55 @@ export const portfolio: PortfolioData = {
         isPlaceholder: true,
       },
     },
-
-    {
-      slug: "kenya-insider",
-      title: "Kenya Insider",
+        {
+      slug: "study-kenya-hub",
+      title: "Study Kenya Hub",
 
       description:
-        "A travel and discovery platform concept focused on helping users explore destinations and experiences in Kenya.",
+        "A centralized education and student-support platform designed to help international and local students explore universities, admission requirements, and academic resources in Kenya.",
 
       category: "Platform",
-      year: "2024", // Verify the project year
+      year: "2025", // Update with exact year if needed
 
       technologies: [
         "Next.js",
+        "React",
         "TypeScript",
         "Tailwind CSS",
       ],
 
-      imageSrc: kenyaInsiderPreview,
-      imageAlt: "Preview of the Kenya Insider travel platform",
+      imageSrc: studykenyaPreview,
+      imageAlt: "Study Kenya Hub education platform interface",
 
-      liveUrl: undefined,
+      liveUrl: "https://study-kenya-platform.vercel.app/",
       repoUrl: undefined,
 
       featured: true,
 
       caseStudy: {
         overview:
-          "A travel and discovery project intended to present information about destinations and experiences in Kenya.",
+          "Study Kenya Hub is a centralized web platform built to simplify higher education discovery and student onboarding in Kenya. It brings together university directories, program details, admission guidance, and practical living resources in one accessible interface.",
 
         problem:
-          "The concept focuses on making travel-related information and destination discovery more accessible.",
+          "Prospective students—especially international applicants—often struggle to navigate fragmented university websites, unclear admission requirements, and scattered relocation information when planning to study in Kenya.",
 
         role:
-          "Project contributor. Replace this description with your verified responsibilities.",
+          "Full-stack developer responsible for product architecture, UI/UX implementation, content structuring, and deployment.",
 
         approach:
-          "Document the actual technologies, application structure, and features implemented in the project.",
+          "Built a fast, responsive web application with Next.js and TypeScript, organizing institutional data and step-by-step student guides into intuitive, searchable views.",
 
         decisions: [
-          "Document a verified decision about navigation or destination discovery.",
-          "Describe an implemented technical decision and its reasoning.",
+          "Structured academic programs, institutions, and application guides into clear, scannable categories for quick comparison.",
+          "Designed a responsive, mobile-first layout so prospective students can easily browse resources across devices.",
+          "Implemented reusable UI components with Tailwind CSS to maintain visual consistency and simplify future content expansion.",
         ],
 
         results: undefined,
-        isPlaceholder: true,
+        isPlaceholder: false,
       },
     },
+
 
     {
       slug: "counterfeit-currency-detection",
@@ -307,77 +309,108 @@ export const portfolio: PortfolioData = {
     },
 
     {
-      slug: "agrilink-mobile-app",
-      title: "AgriLink Mobile App",
+  slug: "cecmku-election-portal",
+  title: "CECMKU Election Portal",
+
+  description:
+    "A secure online election platform designed for the Congolese Students Community at Mount Kenya University, enabling voter registration, candidate applications, and transparent student elections.",
+
+  category: "Web",
+
+  technologies: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Prisma",
+    "MySQL"
+  ],
+
+  imageSrc: cecmkuPreview,
+  imageAlt:
+    "CECMKU online election portal featuring candidate profiles and election management",
+
+  liveUrl: "https://cecmku.top/",
+
+  featured: true,
+
+  caseStudy: {
+    overview:
+      "CECMKU is an online election management platform developed for the Congolese Students Community at Mount Kenya University (MKU). It digitizes the student election process through a centralized platform for voter registration, candidate applications, election administration, and results publication.",
+
+    problem:
+      "Traditional student election processes can involve manual registration, administrative challenges, limited transparency, and difficulties managing election information. The community needed a centralized digital platform to make elections more accessible, organized, and transparent.",
+
+    role:
+      "Full-stack developer responsible for designing, developing, and deploying the election platform.",
+
+    approach:
+      "Developed a responsive web application with dedicated experiences for voters, candidates, and election administrators. Implemented authentication, candidate registration, election management, ballot functionality, and results publication.",
+
+    decisions: [
+      "Designed role-based access for administrators and voters.",
+      "Implemented secure authentication and voter registration.",
+      "Developed candidate application and approval workflows.",
+      "Built election administration and ballot management features.",
+      "Created a responsive interface for desktop and mobile devices."
+    ],
+
+    isPlaceholder: false,
+  },
+},
+
+        {
+      slug: "kenya-insider",
+      title: "Kenya Insider",
 
       description:
-        "An agriculture-focused mobile app interface for AgriLink.",
-
-      category: "Mobile",
-
-      technologies: [],
-
-      imageSrc: agriLinkPreview,
-      imageAlt:
-        "AgriLink mobile app dashboard with farming and product sections",
-
-      liveUrl: "https://agrilink-116df.web.app/",
-
-      featured: true,
-
-      caseStudy: {
-        overview: "A mobile application project named AgriLink.",
-
-        problem:
-          "The project is focused on an agriculture-related mobile experience.",
-
-        role: "Project contributor.",
-
-        approach:
-          "A live project link is available for exploring the current experience.",
-
-        decisions: [],
-        isPlaceholder: true,
-      },
-    },
-
-    {
-      slug: "study-kenya-hub",
-      title: "Study Kenya Hub",
-
-      description:
-        "An education-focused platform concept designed to help users explore study opportunities and access useful educational information in Kenya.",
+        "A locally informed travel and experience-booking platform designed to connect visitors with authentic destinations, curated cultural tours, and personalized trip planning across Kenya.",
 
       category: "Platform",
+      year: "2026", // Update if launched earlier
 
-      technologies: [],
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+      ],
 
-      imageSrc: studykenyaPreview,
-      imageAlt: "Study Kenya Hub project preview",
+      imageSrc: kenyaInsiderPreview,
+      imageAlt: "Preview of the Kenya Insider travel platform",
 
-      liveUrl: "https://study-kenya-platform.vercel.app/",
+      liveUrl: "https://vercel.app",
       repoUrl: undefined,
 
       featured: true,
 
       caseStudy: {
         overview:
-          "Study Kenya Hub is an education-focused project intended to make study-related information and opportunities easier to discover.",
+          "Kenya Insider is a travel discovery and trip-planning platform built to help visitors experience Kenya beyond traditional safaris. It features curated local experiences, regional destination guides, dual-currency pricing (KES and USD), arrival support via Kenya Welcome, and custom itinerary planning backed by Supabase.",
 
         problem:
-          "Finding relevant educational information and study opportunities can be challenging when resources are scattered across different sources.",
+          "Travelers and international visitors often rely on generic tour packages that miss authentic local culture, neighborhood experiences, and practical arrival logistics when exploring Kenya.",
 
         role:
-          "Project contributor. Update this description to reflect your verified responsibilities.",
+          "Full-stack developer responsible for UI/UX implementation, Supabase backend integration, database architecture, authentication, and deployment.",
 
         approach:
-          "Document the actual features, technologies, and implementation used in Study Kenya Hub.",
+          "Built a full-stack web application using Next.js, TypeScript, and Tailwind CSS with Supabase powering user authentication, experience data, booking inquiries, and newsletter subscriptions.",
 
-        decisions: [],
-        isPlaceholder: true,
+        decisions: [
+          "Integrated Supabase for user authentication (sign-in/registration), database storage, and managing experience booking and custom trip inquiries.",
+          "Organized experiences by travel rhythm and regional destination (Nairobi, Maasai Mara, Amboseli, Naivasha, Diani, Mombasa, Lamu, and Watamu) for intuitive discovery.",
+          "Displayed transparent pricing in both KES and USD alongside duration details to serve both local and international travelers.",
+          "Added a dedicated 'Kenya Welcome' arrival-support flow and travel journal subscription backed by structured data persistence.",
+        ],
+
+        results: undefined,
+        isPlaceholder: false,
       },
     },
 
+
+    
     {
       slug: "luxury-estate-website",
       title: "Luxury Estate Website",
